@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Visitor Counter</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      .counter {
+        font-size: 24px;
+        margin-bottom: 20px;
+      }
+      .quote {
+        font-size: 18px;
+        color: #555;
+        margin-bottom: 20px;
+      }
+      button {
+        margin-right: 10px;
+        padding: 10px 15px;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="counter">
+      You have visited this page <strong><%= views %></strong> times.
+    </div>
+
+    <form method="POST" action="/reset" style="display: inline">
+      <button type="submit">Reset</button>
+    </form>
+
+    <form method="GET" action="/repeat" style="display: inline">
+      <button type="submit">Repeat</button>
+    </form>
+  </body>
+</html>
